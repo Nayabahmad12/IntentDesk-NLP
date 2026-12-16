@@ -1,0 +1,49 @@
+message,team
+My card was charged twice,Billing
+Please send a copy of my invoice,Billing
+I see an incorrect payment amount,Billing
+Can I pay by credit card,Billing
+I need a receipt for my purchase,Billing
+There is an extra charge on my bill,Billing
+My payment failed again,Billing
+How do I update my billing address,Billing
+My card was declined at checkout,Billing
+The discount is missing from my invoice,Billing
+I paid twice for one order,Billing
+Why was I charged a fee,Billing
+Where is my package,Delivery
+My order has not arrived,Delivery
+The tracking link is broken,Delivery
+Can you change the shipping address,Delivery
+My delivery is late,Delivery
+When will the parcel arrive,Delivery
+Please send my tracking number,Delivery
+The courier lost my package,Delivery
+I need faster shipping,Delivery
+It says delivered but nothing arrived,Delivery
+Can I reschedule delivery,Delivery
+My parcel is stuck in transit,Delivery
+I forgot my password,Account
+I cannot sign in,Account
+How do I change my email address,Account
+My login code never arrived,Account
+Please unlock my account,Account
+I need to reset my password,Account
+My profile name is wrong,Account
+How do I delete my account,Account
+My login keeps failing,Account
+I lost access to my email,Account
+The sign in page is blank,Account
+My account is locked,Account
+How do I return this item,Returns
+I need a refund,Returns
+Please send a return label,Returns
+Can I exchange this for another size,Returns
+The product arrived damaged,Returns
+Where is my refund,Returns
+I received the wrong item,Returns
+What is your return policy,Returns
+Can you replace a broken product,Returns
+My shoes do not fit and I want an exchange,Returns
+I sent it back last week,Returns
+The item is defective and needs replacement,Returns

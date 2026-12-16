@@ -1,0 +1,42 @@
+<style>
+.block-container {max-width:1160px;padding-top:4.25rem}
+[data-testid="stAppViewContainer"] {background:radial-gradient(ellipse at 80% 10%,#19244b75,transparent 55%),#0a0e20}
+.id-banner {position:relative;overflow:hidden;isolation:isolate;padding:30px 34px;border-radius:24px;
+background:radial-gradient(circle at 94% 120%,#17bcb9,transparent 34%),linear-gradient(112deg,#342073,#673ace 53%,#354fcb);border:1px solid #ffffff26;color:white}
+.id-banner small {font-weight:750;letter-spacing:2.4px;font-size:11px;color:#afefff}
+.id-banner h1 {font-size:clamp(28px,4vw,42px);letter-spacing:-1.3px;padding:10px 0;color:white;line-height:1.15}
+.id-banner p {margin:2px 0;color:#eeeaff;font-size:14px;max-width:72%}
+.id-art {position:absolute;right:11%;top:50%;transform:translateY(-50%) rotate(-12deg);width:112px;height:78px;
+background:linear-gradient(140deg,#fff,#b6eaff);border-radius:14px;box-shadow:10px 12px #5ce5dd,20px 24px #25227766;z-index:-1}
+.id-art:before {content:"";position:absolute;inset:0;background:linear-gradient(130deg,#ffecab,#ff88ba);clip-path:polygon(0 0,100% 0,50% 64%);border-radius:14px}
+.id-art:after {content:"";position:absolute;inset:-63px -50px;border:1px solid #ffffff44;border-radius:50%;box-shadow:0 0 0 32px #ffffff0d,0 0 0 65px #ffffff0d}
+[data-testid="stTabs"] [role="tablist"] {gap:10px;margin:10px 0 14px}
+[data-testid="stTabs"] [role="tab"] {padding:10px 14px;border-radius:10px;min-height:44px;color:#c0c9ed}
+[data-testid="stTabs"] [role="tab"][aria-selected="true"] {background:#382f69;color:#efeaff}
+[data-testid="stTabs"] [role="tab"] p {font-weight:600}
+[data-testid="stButton"] button[kind="primary"] {background:linear-gradient(110deg,#7842dc,#3958d7);border:0;border-radius:12px;color:white;padding:12px 22px;box-shadow:0 6px 18px #623bdd33}
+[data-testid="stButton"] button[kind="primary"]:hover {filter:brightness(1.17)}
+[data-testid="stMetric"],[data-testid="stVerticalBlockBorderWrapper"] {border-radius:18px}
+[data-testid="stMetric"] {background:linear-gradient(130deg,#232c50,#151b34);border:1px solid #364369;padding:16px 20px}
+[data-testid="stMetricValue"] {color:#76e9da}
+[data-testid="stColumn"]:nth-child(2) [data-testid="stMetricValue"] {color:#ffafcb}
+[data-testid="stColumn"]:nth-child(3) [data-testid="stMetricValue"] {color:#ffcf76}
+.st-key-composer,.st-key-probabilities {background:#141b33;border:1px solid #303b60!important;border-radius:20px!important;padding:22px!important}
+.st-key-composer h3 {color:#abceff}
+.st-key-probabilities h3 {color:#b9adff}
+.id-score {margin:3px 0 10px}
+.id-score div {display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600}
+.id-score i {height:10px;width:10px;border-radius:50%;background:var(--tone)}
+.id-score strong {margin-left:auto;color:var(--tone)}
+.id-score meter {appearance:none;width:100%;height:9px;display:block;margin-top:9px;background:#2d3759;border:0;border-radius:8px}
+.id-score meter::-webkit-meter-bar {background:#2d3759;border:0;border-radius:8px}
+.id-score meter::-webkit-meter-optimum-value {background:var(--tone);border-radius:8px}
+.id-score meter::-moz-meter-bar {background:var(--tone)}
+@media(max-width:740px){.id-art{display:none}.id-banner{padding:22px}.id-banner p{max-width:100%}.block-container{padding-inline:16px}}
+</style>
+<header class="id-banner">
+<small>INTENTDESK &nbsp; / &nbsp; SUPPORT OPERATIONS</small>
+<h1>Ticket routing assistant</h1>
+<p>English tickets · Saved locally · Scores below 50% go to manual review</p>
+<span class="id-art" aria-hidden="true"></span>
+</header>

@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+history.sqlite*
+venv/
+env/
+*.py[co]
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.env
+.env.*
+secrets.toml
+*.db*
+*.sqlite*
+history.csv
+ticket_history.csv
