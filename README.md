@@ -1,45 +1,86 @@
-# IntentDesk
+# IntentDesk – AI-Powered Ticket Routing Assistant
 
-Classify English support tickets into Account, Billing, Delivery or Returns. The app runs locally and assigns tickets to local queues.
+An intelligent customer support ticket classification and routing system built using Natural Language Processing, Machine Learning and Streamlit.
 
-## Run on this Windows computer
+## Project Overview
 
-1. Open the IntentDesk folder in VS Code.
-2. After setup, double-click Start-IntentDesk.cmd to start Streamlit. If it is already running, use the URL in the terminal.
-3. Select **Classify & route**. Try "Please reset my password" or "My package is late".
-4. Open **Model evaluation** to inspect, filter or download examples.
-5. Stop a terminal session with Ctrl+C.
+IntentDesk automatically analyzes customer support messages and recommends the appropriate department. It helps businesses reduce manual ticket classification and improve customer support efficiency.
 
-The bundled synthetic dataset yields 77.1% accuracy in four-fold cross-validation (37 of 48 tickets). This small sample is for demonstration.
+## Features
 
-## Fresh installation on Windows
+- Automatic customer ticket classification
+- Department probability visualization
+- Confidence-based ticket routing
+- Manual review for predictions below 50% confidence
+- Batch CSV ticket classification
+- Interactive analytics dashboard
+- Ticket history and queue management
+- Model performance evaluation
+- Modern Streamlit user interface
 
-Install Python 3.14 and VS Code. Clone this repository or extract the ZIP, open the folder containing app.py and choose Terminal > New Terminal. Run each line in PowerShell with internet access for installation.
+## Technologies Used
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe test_app.py
-.\.venv\Scripts\python.exe -m streamlit run app.py
+- Python
+- Natural Language Processing
+- Machine Learning
+- Scikit-learn
+- Pandas
+- NumPy
+- Streamlit
+
+## Project Workflow
+
+Customer Message → NLP Preprocessing → Feature Extraction → Machine Learning Classification → Department Prediction → Ticket Routing
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/IntentDesk-NLP.git
 ```
 
-## How it works
+Navigate to the project directory:
 
-1. pandas reads tickets.csv, an original synthetic dataset of 12 messages per team.
-2. TF-IDF gives a numerical weight to words and two-word phrases after removing common English words.
-3. Logistic regression learns which features predict each team. Four-fold stratified cross-validation refits the entire pipeline on each training fold before scoring unseen rows.
-4. The app trains a final model on all rows. A top score below 50% prompts review. This is a demonstration threshold. Scores are uncalibrated and unrelated messages can still match familiar words.
+```bash
+cd IntentDesk-NLP
+```
 
-To improve the model, append diverse anonymized examples using the same two columns and restart the app. Keep at least four examples per class. Update the total in test_app.py if the dataset size changes. Evaluate on independent real tickets before operational use.
+Install the required dependencies:
 
+```bash
+pip install -r requirements.txt
+```
 
-## Working with tickets
+## Run the Application
 
-- Use Batch CSV with sample.csv or your own UTF-8 message column. Each submission creates new records, including repeated tickets. Limits are 5 MB, 1,000 rows and 1,500 characters per message.
-- History & queues filters assigned tickets. Reports include all four probabilities as fractions between 0 and 1. Unknown inputs have blank probabilities. Intent names describe each department broadly.
-- Analytics counts all saved assignments. Model evaluation uses the separate labeled training data.
-- Messages are stored in plain text in history.sqlite across restarts. Anyone with access to this app or database can read them. Use anonymized messages. No external help desk receives data.
-- Restart Streamlit from this folder to apply the dark theme and local server settings.
-On Windows after setup, double-click Start-IntentDesk.cmd or run the Streamlit command above in VS Code. Keep the terminal open while using http://localhost:8512. Start only one copy.
+```bash
+python -m streamlit run app.py
+```
 
+Open the application at [http://localhost:8501](http://localhost:8501) or the URL displayed in your terminal.
 
+## Example Input
+
+I was charged twice for my order.
+
+Expected Department: Billing
+
+## Model Evaluation
+
+The application provides a model evaluation dashboard to analyze classification performance.
+
+## Future Enhancements
+
+- BERT-based intent classification
+- Multilingual customer support
+- Customer sentiment analysis
+- Automatic ticket priority detection
+- AI-powered response generation
+- Cloud deployment
+
+## Author
+
+Nayab Ahmad
+
+B.Tech Computer Engineering – Artificial Intelligence and Machine Learning
